@@ -83,3 +83,45 @@ nav a:first-of-type {
   }
 }
 </style>
+
+
+
+
+
+
+
+
+<div v-xif="color==='red'" style="height: 100px; width:100%; background-color:red"></div>
+<div v-xelse-xif="color==='green'" style="height: 100px; width:100%; background-color:green"></div>
+<div v-xelse-xif="color==='blue'" style="height: 100px; width:100%; background-color:blue"></div>
+<div v-xelse style="height: 100px; width:100%;">Sorry, What's that even!</div>
+<a v-bind:href="refactoryLink">Refacory Website</a>
+<img src="" v-bind:alt="imageAlt"/>
+
+      color:'nitah',
+      refactoryLink:'https://refactory.academy/',
+      style: 'height: 100px; width=100%; background-color:yellow',
+      imageAlt: 'apple'
+
+
+          <span><b> Product name: </b> </span>
+    <span>
+      {{ productName }}
+    </span>
+    <form action="">
+      <input
+        type="text"
+        placeholder="Enter the product name"
+        v-model="productName"
+        name="Product Name"
+      />
+    </form>
+    <!-- <button v-on:click='sayHello()'>Say Hello</button> -->
+    <button @click='sayHello()'>Say Hello</button>
+
+
+        sayHello() {
+      alert('Hello!')
+    }
+
+    productName: 'ear pins',
